@@ -1,0 +1,12 @@
+@media (width = 700px) {
+  [popover] {
+    position-area: bottom span-right;
+    width: 90px;
+    height: 150px;
+  }
+  .navigation {
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+  }
+}
